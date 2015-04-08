@@ -6,14 +6,13 @@ Module:
 
 https://github.com/UA3MQJ/fpga-synth/blob/master/modules/midi_in.v
 
-Sheme in Altium Designer
-https://github.com/UA3MQJ/fpga-synth/raw/master/pcb/midi_in/midi_in.altium.zip
+<a href="https://github.com/UA3MQJ/fpga-synth/tree/master/pcb/midi_in">Sheme in Altium Designer</a>
 
-Gerber files
-https://github.com/UA3MQJ/fpga-synth/raw/master/pcb/midi_in/midi_in.gerbers.zip
+<a href="https://github.com/UA3MQJ/fpga-synth/raw/master/pcb/midi_in/midi_in.gerbers.zip">Gerber files</a>
 
 Order in - https://imall.iteadstudio.com/sales/order/view/order_id/48017/
 
+Previews on http://mayhewlabs.com/webGerber/
 ![](https://github.com/UA3MQJ/fpga-synth/blob/master/pcb/midi_in/midi_in_top.png?raw=true)
 
 ![](https://github.com/UA3MQJ/fpga-synth/blob/master/pcb/midi_in/midi_in_bottom.png?raw=true)
