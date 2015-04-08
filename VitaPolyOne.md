@@ -1,4 +1,3 @@
-# VitaPolyOne
 ## Features
 
 * Controlled by MIDI commands
