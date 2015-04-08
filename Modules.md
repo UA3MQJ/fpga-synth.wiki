@@ -33,3 +33,9 @@
 <tr><td><a href="https://github.com/UA3MQJ/fpga-synth/blob/master/modules/pwm8dac1.v">pwm8dac1.v</a></td><td> Yes </td><td>  8 -> 1 PWM D/A converter Fdiscr = CLK/256 </td><td> 17</td><td> - </td><td> - </td><td> 194 МГц / 194 МГц </td><td> recommended for use </td></tr>
 
 </table>
+
+## MIDI_IN 
+<table>
+<tr><th> Monule Name </th><th> CLK </th><th> Function </th><th> Cells </th><th> MEM </th><th> MUL </th><th> Fmax/Restricted Fmax on C iv</th><th> Comment </th></tr>
+<tr><td><a href="https://github.com/UA3MQJ/fpga-synth/blob/master/modules/midi_in.v">midi_in.v</a></td><td> Yes </td><td> MIDI message decoder </td><td> ? </td><td> ? </td><td> ? </td><td> ? МГц / ? МГц </td><td>  </td></tr>
+</table>
