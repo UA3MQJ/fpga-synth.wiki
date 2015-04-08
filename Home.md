@@ -29,7 +29,7 @@ Control and display unit:
 
 ## The structure of the source tree
 
-_modules_ - modules are the building blocks of the synthesizer (common to all synthesizers)
+<a href="https://github.com/UA3MQJ/fpga-synth/wiki/Modules">modules</a> - modules are the building blocks of the synthesizer (common to all synthesizers)
 
 _benches_ - Test modules, which I check the work of the individual modules. Use <a href="http://bleyer.org/icarus/">Icarus Verilog</a>
 
