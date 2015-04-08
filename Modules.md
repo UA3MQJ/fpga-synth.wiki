@@ -1,10 +1,10 @@
-* Single button
-* Switch
-* Led
-* Single 7-segment display
-* MIDI In
-* 1Bit Audio out
-* VCA
+* <a href="https://github.com/UA3MQJ/fpga-synth/wiki/Single_button">Single button</a>
+* <a href="https://github.com/UA3MQJ/fpga-synth/wiki/Switch">Switch</a>
+* <a href="https://github.com/UA3MQJ/fpga-synth/wiki/Led">Led</a>
+* <a href="https://github.com/UA3MQJ/fpga-synth/wiki/Single_7-segment_display">Single 7-segment display</a>
+* <a href="https://github.com/UA3MQJ/fpga-synth/wiki/MIDI_In">MIDI In</a>
+* <a href="https://github.com/UA3MQJ/fpga-synth/wiki/1Bit_Audio_out">1Bit Audio out</a>
+* <a href="https://github.com/UA3MQJ/fpga-synth/wiki/VCA">VCA</a>
 
 # FPGA modules
 ## Generators
