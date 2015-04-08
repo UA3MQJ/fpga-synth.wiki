@@ -35,7 +35,7 @@ _benches_ - Test modules, which I check the work of the individual modules. Use 
 
 _ModuleTester_ - Test project in the Quartus 11 in which I insert the test module, load it and compile inputs to determine its size in cells, memory multipliers, as well as the maximum frequency
 
-_VitaPolyOne_ - Quartus project of synthesizer <a href="https://sites.google.com/site/analogsynthdiy/sobstvennye-razrabotki/sintezator-na-baze-plis/6-vsti/1-vita-poly">VitaPolyOne</a>
+<a href="https://github.com/UA3MQJ/fpga-synth/wiki/VitaPolyOne">VitaPolyOne</a> - Quartus project of synthesizer <a href="https://sites.google.com/site/analogsynthdiy/sobstvennye-razrabotki/sintezator-na-baze-plis/6-vsti/1-vita-poly">VitaPolyOne</a>
 
 ## Please donate project
 
