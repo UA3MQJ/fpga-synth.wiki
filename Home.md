@@ -29,11 +29,11 @@ Control and display unit:
 
 ## The structure of the source tree
 
-<a href="https://github.com/UA3MQJ/fpga-synth/wiki/Modules">modules</a> - modules are the building blocks of the synthesizer (common to all synthesizers)
+<a href="https://github.com/UA3MQJ/fpga-synth/wiki/Modules">Modules</a> - modules are the building blocks of the synthesizer (common to all synthesizers)
 
 _benches_ - Test modules, which I check the work of the individual modules. Use <a href="http://bleyer.org/icarus/">Icarus Verilog</a>
 
-_ModuleTester_ - Test project in the Quartus 11 in which I insert the test module, load it and compile inputs to determine its size in cells, memory multipliers, as well as the maximum frequency
+<a href="https://github.com/UA3MQJ/fpga-synth/wiki/ModuleTester">ModuleTester</a> - Test project in the Quartus 11 in which I insert the test module, load it and compile inputs to determine its size in cells, memory multipliers, as well as the maximum frequency
 
 <a href="https://github.com/UA3MQJ/fpga-synth/wiki/VitaPolyOne">VitaPolyOne</a> - Quartus project of synthesizer <a href="https://sites.google.com/site/analogsynthdiy/sobstvennye-razrabotki/sintezator-na-baze-plis/6-vsti/1-vita-poly">VitaPolyOne</a>
 
