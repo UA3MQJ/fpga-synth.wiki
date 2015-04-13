@@ -13,7 +13,6 @@ http://sound.westhost.com/articles/vca-techniques.html
 
 **Implementation**
 
-![](https://github.com/UA3MQJ/fpga-synth/blob/master/schemes/VCA/VCA_keys_0.png?raw=true)
-![](https://github.com/UA3MQJ/fpga-synth/blob/master/schemes/VCA/VCA_keys_1.png?raw=true)
+![](https://github.com/UA3MQJ/fpga-synth/blob/master/schemes/VCA/VCA_keys_2.png?raw=true)
 
-Src in Multisim https://github.com/UA3MQJ/fpga-synth/blob/master/schemes/VCA/VCA.ms13
+Src in Multisim https://github.com/UA3MQJ/fpga-synth/blob/master/schemes/VCA/VCA_2.ms13
