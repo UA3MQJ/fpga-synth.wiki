@@ -6,6 +6,8 @@ FPGA (a digital Field Programmable Array) based modular synth.
 
 I'm doing an open source project of the hardware platform for creating digital and analog synthesizers. The project consists of modules from which (as of bricks), you can create your desired synthesizer (Mono Synth, Poly Synth, Organ, etc).
 
+License GPLv3.
+
 ## Technical specifications and parameters that are planned
 
 Generating Unit:
